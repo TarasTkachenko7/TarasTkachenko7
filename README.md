@@ -1,4 +1,4 @@
-<h1 data-importer="text" align="center">Android Developer - Ткаченко Тарас (aka Mr.TT)</h1>
+<h1 data-importer="text" align="center">Android Developer - Ткаченко Тарас</h1>
 
 ###
 
